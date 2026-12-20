@@ -1,0 +1,33 @@
+mqtt:
+  enabled: true
+  host: mqtt
+  port: 1883
+
+detectors:
+  cpu1:
+    type: cpu
+
+cameras:
+  test:
+    ffmpeg:
+      inputs:
+        - path: /media/input/car-stopping.mp4
+          input_args: -re -stream_loop -1 -fflags +genpts
+          roles:
+            - detect
+    detect:
+      enabled: true
+      width: 768
+      height: 432
+      fps: 5
+    record:
+      enabled: false
+    snapshots:
+      enabled: false
+
+    objects:
+      track:
+        - person
+        - bicycle
+        - car
+version: 0.18-0

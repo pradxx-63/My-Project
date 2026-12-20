@@ -1,0 +1,27 @@
+# Frigate source repository
+/frigate-source/
+
+# Terminal recording (may contain credentials)
+/frigateNvr.cast
+
+# VS Code workspace settings
+/.vscode/
+
+# Sample video and generated recordings
+/frigate-nvr/media/*
+/frigate-nvr/recordings/*
+
+# Frigate database and runtime files
+/frigate-nvr/config/*.db
+/frigate-nvr/config/*.db-wal
+/frigate-nvr/config/*.db-shm
+/frigate-nvr/config/.jwt_secret
+/frigate-nvr/config/.exports
+/frigate-nvr/config/*.lock
+/frigate-nvr/config/.runtime_state.json
+/frigate-nvr/config/.vacuum
+/frigate-nvr/config/backup_*
+
+# Python cache
+__pycache__/
+*.pyc
